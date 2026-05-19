@@ -1,0 +1,14 @@
+C:\Users\Md Shamim\Downloads\PipeGameSolution\Master\bin\Debug\net10.0\Master.exe
+C:\Users\Md Shamim\Downloads\PipeGameSolution\Master\bin\Debug\net10.0\Master.deps.json
+C:\Users\Md Shamim\Downloads\PipeGameSolution\Master\bin\Debug\net10.0\Master.runtimeconfig.json
+C:\Users\Md Shamim\Downloads\PipeGameSolution\Master\bin\Debug\net10.0\Master.dll
+C:\Users\Md Shamim\Downloads\PipeGameSolution\Master\bin\Debug\net10.0\Master.pdb
+C:\Users\Md Shamim\Downloads\PipeGameSolution\Master\obj\Debug\net10.0\Master.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Md Shamim\Downloads\PipeGameSolution\Master\obj\Debug\net10.0\Master.AssemblyInfoInputs.cache
+C:\Users\Md Shamim\Downloads\PipeGameSolution\Master\obj\Debug\net10.0\Master.AssemblyInfo.cs
+C:\Users\Md Shamim\Downloads\PipeGameSolution\Master\obj\Debug\net10.0\Master.csproj.CoreCompileInputs.cache
+C:\Users\Md Shamim\Downloads\PipeGameSolution\Master\obj\Debug\net10.0\Master.dll
+C:\Users\Md Shamim\Downloads\PipeGameSolution\Master\obj\Debug\net10.0\refint\Master.dll
+C:\Users\Md Shamim\Downloads\PipeGameSolution\Master\obj\Debug\net10.0\Master.pdb
+C:\Users\Md Shamim\Downloads\PipeGameSolution\Master\obj\Debug\net10.0\Master.genruntimeconfig.cache
+C:\Users\Md Shamim\Downloads\PipeGameSolution\Master\obj\Debug\net10.0\ref\Master.dll

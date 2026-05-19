@@ -1,0 +1,14 @@
+C:\Users\Md Shamim\Downloads\PipeGameSolution\Agent\bin\Debug\net10.0\Agent.exe
+C:\Users\Md Shamim\Downloads\PipeGameSolution\Agent\bin\Debug\net10.0\Agent.deps.json
+C:\Users\Md Shamim\Downloads\PipeGameSolution\Agent\bin\Debug\net10.0\Agent.runtimeconfig.json
+C:\Users\Md Shamim\Downloads\PipeGameSolution\Agent\bin\Debug\net10.0\Agent.dll
+C:\Users\Md Shamim\Downloads\PipeGameSolution\Agent\bin\Debug\net10.0\Agent.pdb
+C:\Users\Md Shamim\Downloads\PipeGameSolution\Agent\obj\Debug\net10.0\Agent.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Md Shamim\Downloads\PipeGameSolution\Agent\obj\Debug\net10.0\Agent.AssemblyInfoInputs.cache
+C:\Users\Md Shamim\Downloads\PipeGameSolution\Agent\obj\Debug\net10.0\Agent.AssemblyInfo.cs
+C:\Users\Md Shamim\Downloads\PipeGameSolution\Agent\obj\Debug\net10.0\Agent.csproj.CoreCompileInputs.cache
+C:\Users\Md Shamim\Downloads\PipeGameSolution\Agent\obj\Debug\net10.0\Agent.dll
+C:\Users\Md Shamim\Downloads\PipeGameSolution\Agent\obj\Debug\net10.0\refint\Agent.dll
+C:\Users\Md Shamim\Downloads\PipeGameSolution\Agent\obj\Debug\net10.0\Agent.pdb
+C:\Users\Md Shamim\Downloads\PipeGameSolution\Agent\obj\Debug\net10.0\Agent.genruntimeconfig.cache
+C:\Users\Md Shamim\Downloads\PipeGameSolution\Agent\obj\Debug\net10.0\ref\Agent.dll
